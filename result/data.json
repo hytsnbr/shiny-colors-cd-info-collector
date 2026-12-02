@@ -1,5 +1,5 @@
 {
-  "createdAt": 1789499569,
+  "createdAt": 1796177227,
   "info": [
     {
       "title": "THE IDOLM@STER SHINY COLORS BRILLI@NT WING 01 Spread the Wings!!",
@@ -9174,6 +9174,20 @@
       "limited": true,
       "series": "Song for Prism",
       "artist": "No 1 feel alone",
+      "downloadSiteList": [],
+      "purchaseSiteList": []
+    },
+    {
+      "title": "THE IDOLM@STER SHINY COLORS Song for Prism OVERLAY OF HOPES / 泡沫に染まる",
+      "recordNumbers": [
+        "LACA-25318"
+      ],
+      "releaseDate": "2026-12-23",
+      "cdInfoPageUrl": "https://shinycolors.lantis.jp/releaseinfo/laca-25318/",
+      "jacketUrl": "https://shinycolors.lantis.jp/X9pa5jNY/wp-content/uploads/2026/11/LACA-25318.jpg",
+      "limited": true,
+      "series": "Song for Prism",
+      "artist": "シャイニーカラーズ",
       "downloadSiteList": [],
       "purchaseSiteList": []
     },
