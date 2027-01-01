@@ -9,11 +9,17 @@ class StoreTest {
 
     @Test
     void success_getByDomain() {
-        final var targetHtmlName = "Yodobashi";
-        final var excepted = Store.YODOBASHI;
-        final var actual = Store.getByHtmlName(targetHtmlName);
+        final var targetHtmlName1 = "ソフマップ";
+        final var excepted1 = Store.SOFMAP;
+        final var actual1 = Store.getByHtmlName(targetHtmlName1);
 
-        assertEquals(excepted, actual);
+        assertEquals(excepted1, actual1);
+
+        final var targetHtmlName2 = "Sofmap";
+        final var excepted2 = Store.SOFMAP;
+        final var actual2 = Store.getByHtmlName(targetHtmlName2);
+
+        assertEquals(excepted2, actual2);
     }
 
     @Test
