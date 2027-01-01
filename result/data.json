@@ -1,5 +1,5 @@
 {
-  "createdAt": 1796281423,
+  "createdAt": 1798819442,
   "info": [
     {
       "title": "THE IDOLM@STER SHINY COLORS BRILLI@NT WING 01 Spread the Wings!!",
@@ -13543,6 +13543,41 @@
         {
           "name": "ソフマップ",
           "url": "https://a.sofmap.com/product_detail.aspx",
+          "isHiRes": false
+        }
+      ]
+    },
+    {
+      "title": "THE IDOLM@STER SHINY COLORS Monad / EN",
+      "recordNumbers": [
+        "LACM-24871"
+      ],
+      "releaseDate": "2027-01-27",
+      "cdInfoPageUrl": "https://shinycolors.lantis.jp/releaseinfo/lacm-24871/",
+      "jacketUrl": "https://shinycolors.lantis.jp/X9pa5jNY/wp-content/uploads/2026/12/LACM-24871.jpg",
+      "limited": false,
+      "series": "OTHER",
+      "artist": "Fumage",
+      "downloadSiteList": [],
+      "purchaseSiteList": [
+        {
+          "name": "animate",
+          "url": "https://www.animate-onlineshop.jp/pn/%E3%80%90%E9%9F%B3%E6%A5%BD%E3%80%91THE+IDOLM%40STER+SHINY+COLORS+%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB/pd/3643140/",
+          "isHiRes": false
+        },
+        {
+          "name": "Amazon CD",
+          "url": "https://www.amazon.co.jp/%E3%80%90Amazon-co-jp%E9%99%90%E5%AE%9A%E3%80%91-IDOLM-SHINY-COLORS-%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB/dp/B0HR3WMSMF/ref=sr_1_1_sspa",
+          "isHiRes": false
+        },
+        {
+          "name": "GAMERS",
+          "url": "https://www.gamers.co.jp/pn/%E3%80%90%E3%83%9E%E3%82%AD%E3%82%B7%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E3%80%91THE+IDOLM%40STER+SHINY+COLORS+%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB/pd/10959000/",
+          "isHiRes": false
+        },
+        {
+          "name": "ソフマップ",
+          "url": "https://www.sofmap.com/product_detail.aspx",
           "isHiRes": false
         }
       ]
